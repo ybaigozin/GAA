@@ -1,0 +1,27 @@
+{
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "title": "The General Adaptive Agency (GAA) Framework: original July 2025 working paper with errata",
+  "creators": [
+    {
+      "name": "Baigozin, Yerbol"
+    }
+  ],
+  "description": "<p>Archive of the original July 2025 working paper <em>The General Adaptive Agency (GAA) Framework</em>, unchanged, together with its published errata. The errata correct stock/flow type mismatches, sign conventions and overstated equivalences, and separate established errors from research proposals. The framework is exploratory; its universal theoretical claims are not validated. Empirical tests, including negative results, are recorded at https://github.com/ybaigozin/gaa-evidence.</p>",
+  "access_right": "open",
+  "license": "other-nc",
+  "keywords": [
+    "adaptive agents",
+    "General Adaptive Agency",
+    "Net Strategic Vitality",
+    "errata",
+    "working paper"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ybaigozin/gaa-evidence",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ]
+}
