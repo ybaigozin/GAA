@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you cite this work, please cite it as below and read the errata in the errata/ folder."
+type: software
+title: "The General Adaptive Agency (GAA) Framework: original July 2025 working paper with errata"
+authors:
+  - family-names: Baigozin
+    given-names: Yerbol
+repository-code: "https://github.com/ybaigozin/GAA"
+keywords:
+  - adaptive agents
+  - General Adaptive Agency
+  - Net Strategic Vitality
+preferred-citation:
+  type: report
+  title: "The General Adaptive Agency (GAA) Framework"
+  authors:
+    - family-names: Baigozin
+      given-names: Yerbol
+  year: 2025
+  month: 7
+  notes: "Working paper. Read with the errata in https://github.com/ybaigozin/GAA/tree/main/errata"
