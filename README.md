@@ -23,6 +23,10 @@ This paper is a work in progress and is being shared publicly to invite discussi
 
 The original July 2025 paper remains unchanged as the historical publication. Read the **[Errata and Clarifications v1.1](errata/GAA_Errata_v1.1.md)** before relying on its equations or AI-agent applications. The errata corrects stock/flow type mismatches, sign conventions and overstated equivalences, and distinguishes established errors from research proposals. The framework is exploratory and its universal theoretical claims remain unvalidated.
 
+## Empirical tests
+
+Code, results and verdicts of the empirical tests, including negative results, are in **[ybaigozin/gaa-evidence](https://github.com/ybaigozin/gaa-evidence)**. The first record is the Kauffman Firm Survey analysis: on real firm data, the archival NSV proxies do not predict viability better than lagged profit.
+
 ## How to Read the Paper
 
 For the best reading experience, please download the formatted PDF from this repository if available. The full text is also provided in `GAA_Framework_Paper.md`.
